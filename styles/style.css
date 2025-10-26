@@ -1,0 +1,37 @@
+html {
+  /* px means "pixels". The base font size is now 10 pixels high */
+  font-size: 0px;
+  /* Replace PLACEHOLDER with the font-family property value you got from Google Fonts */
+  font-family: Bitcount Grid Single;
+Background-color: #00539f;
+}
+
+Body{
+Width: 900px;
+Margin: 100px auto;
+Background-color: #ff9500;
+Padding: 50px 50px 50px 50px;
+Border: 10px solid black;
+}
+
+h1 {
+Margin: 0;
+Padding: 50px 0;
+color: #00539f;
+Text-shadow: 20px 10px 20px #00539f;
+Font-size: 100px;
+Text-align: center;
+}
+
+Img {
+Display: block;
+Margin: 5px auto;
+Max-width: 100%;
+}
+
+P,
+Li {
+Font-size: 16px;
+Line-height: 2;
+Letter-spacing: 1px;
+}
